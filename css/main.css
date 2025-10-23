@@ -1,0 +1,80 @@
+.escudo{
+    background-color: lightgreen;
+    border: solid 2px black;
+    border-radius: 16px;
+    margin: 10px;
+    padding: 20px;  
+    text-align: center;
+}
+.escudo img{
+    height: 100px;
+    width: auto;
+}
+.nav-bar{
+    border-radius: 16px;
+    border: solid 2px black;
+    margin: 10px;
+    height: 60px;
+    text-align: center;
+    background-color: yellow;
+}
+.nav-bar ul{
+    display: flex;
+    gap: 100px;
+    list-style: none;
+    justify-content: center;
+}
+.nav-bar ul li a{
+    text-decoration: none;
+}
+.cards{
+    margin: 10px;
+    gap: 10px;
+    display: flex;
+}
+.login a{
+    text-decoration: none;
+    color: black;
+    margin-bottom: 10px;
+}
+.login{
+    display: inline;
+    border-radius: 16px;
+    border: solid 2px black;
+    padding: 10px;
+    width: 150px;
+    padding-top: 30px;
+    text-align: center;
+}
+.login button{
+    margin-bottom: 20px;
+}
+.datos{
+    display: block;
+    border-radius: 16px;
+    border: solid 2px black;
+    padding: 10px;
+    text-align: center;
+    flex-grow: 1;
+    background-color: green;
+    color: white;
+}
+.datos p{
+    color: black;
+}
+.video{
+    border-radius: 16px;
+    border: solid 2px black;
+    padding: 10px;
+    background-color: black;
+    width: 500px;
+    text-align: center;
+}
+.contacto{
+    text-align: center;
+    border-radius: 16px;
+    border: solid 2px black;
+    padding: 10px;
+    align-items: center;
+    background-color: yellow;
+}

@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/FormContacto.css">
+    <title>Formulario Contacto</title>
+</head>
+<body>
+    <form action="" class="form-contacto" onsubmit="return validar();">
+        <h2>Contacto</h2>
+        <label for="">Correo Electronico</label><br><br>
+        <input type="text" placeholder="usuario@mail.com" id="email"><br><br>
+        <label for="">Fecha de Nacimiento</label><br><br>
+        <input type="date" placeholder="dd /mm/ aaaa"><br><br>
+        <label for="">Telefono</label><br><br>
+        <input type="text" placeholder="Telefono" id="phone"><br><br>
+        <input type="button" value="Enviar" id="Enviar" onclick="validar(this)">
+    </form>
+    <script src="js/FormContacto.js"></script>
+</body>
+</html>

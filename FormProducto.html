@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/FormProducto.css">
+    <title>Formulario Producto</title>
+</head>
+<body>
+    <form action="" method="post">
+        <div class="basic-datos">
+            <h2>Datos Basicos</h2>
+            <label for="">Nombre del Producto</label>
+            <input type="text" id="producto">
+            <br><br>
+            <label for="">Descripcion</label><br>
+            <textarea name="" id="Descripcion"></textarea>
+            <br><br>
+            <label for="">Foto</label>
+            <br>
+            <button>Examinar...</button>No se ha seleccionado ningun archivo
+            <br><br>
+            <input type="checkbox" id="info">
+            <label for="">Añadir informacion confidencial</label>
+        </div>  
+        <div class="economic-datos">
+            <h2>Datos Economicos</h2>
+            <label for="">Precio</label>
+            <input type="number" name="" id="precio">$      
+            <label for="">Impuestos</label>
+            <select name="" id="Impuestos">
+                <option value="">1%</option>
+                <option value="">2%</option>
+                <option value="">3%</option>
+                <option value="">4%</option>
+                <option value="">5%</option>
+                <option value="">6%</option>
+                <option value="">7%</option>
+                <option value="">8%</option>
+                <option value="">9%</option>
+                <option value="">10%</option>
+                <option value="">11%</option>
+                <option value="">12%</option>
+                <option value="">13%</option>
+            </select>
+            <br><br>
+            <label for="">Promocion</label><br>
+            <input type="checkbox" id="Ninguno">
+            <label for="">Ninguno</label><br>
+            <input type="checkbox" id="Transporte">
+            <label for="">Transporte Gratuito</label><br>
+            <input type="checkbox" id="Descuento">
+            <label for="">Descuento 5%</label><br> 
+        </div>
+        <button type="button" id="btnGuardar">Guardar Cambios</button>
+        <button type="button" id="btnBorrar" onclick="limpiarDatos()">Borrar Datos Ingresados</button>
+    </form>
+    <script src="js/FormProducto.js"></script>
+</body>
+</html>

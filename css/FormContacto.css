@@ -1,0 +1,27 @@
+body{
+    justify-content: center; 
+    align-items: center;
+}
+.form-contacto{
+    border: solid 6px grey;
+    background-color: lightgrey;
+    width: 350px;
+    padding: 5px;
+    margin-left: 550px;
+    padding-left: 20px;
+}
+.form-contacto #Enviar{
+    background-color: orange;
+    color: black;
+    border-radius: 16px;
+    border: none;
+    width: 90%;
+    height: 30px;
+}
+.form-contacto input{
+    width: 90%;
+    height: 30px;
+}
+.form-contacto h2{
+    text-align: center;
+}

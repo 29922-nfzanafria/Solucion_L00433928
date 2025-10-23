@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/FormRegistro.css">
+    <title>Formulario Registro</title>
+</head>
+
+<body>
+    <form action="" method="post">
+        <div class="form-direccion">
+            <h2>DIRECCION DE DESTINO</h2>
+            <label for="calle-principal">Callle Principal</label><br>
+            <input type="text" name="calle-principal" id="calle-principal"><br><br>
+            <label for="Transversal">Transversal</label><br>
+            <input type="text" name="Transversal" id="Transversal"><br><br>
+            <div class="check-box">
+                <input type="checkbox" id="Propietario" name="entrega-propietario">
+                <label for="Propietario">Entrega al Propietario</label><br>
+                <input type="checkbox" id="tercero" name="entrega-tercero">
+                <label for="tercero">Entrega a un tercero</label>
+            </div>
+            <br>
+            <label for="canton">Cantones: </label>
+            <select name="canton" id="canton">
+                <option value=""></option>
+                <option value="1">Quito</option>
+                <option value="2">Mejia</option>
+                <option value="3">Rumiñahui</option>
+                <option value="4">Cayambe</option>
+            </select><br><br>
+            <button type="submit" id="sendDatos">ENVIAR DATOS</button>
+        </div>
+        <div class="form-tercero" style="display: none;" id="form-tercero">
+            <h2>INFORMACION CONFIDENCIAL</h2>
+            <label for="postal">Codigo Postal</label>
+            <input type="text" name="postal" id="postal"><br><br>
+            <label for="direccion">Referencia de Direccion</label><br>
+            <textarea name="direccion" id="direccion"></textarea><br><br>
+            <button type="submit">Guardar</button>
+        </div>
+
+    </form>
+    <script src="js/FormRegistro.js"></script>
+</body>
+
+</html>
